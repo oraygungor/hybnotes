@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   build-sitemap:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
 
     steps:
       - name: Checkout
